@@ -8,38 +8,38 @@
 <clipPath id="barClip"><rect x="25" y="72" width="445" height="9" rx="4.5"/></clipPath>
 <rect x="25" y="72" width="445" height="9" rx="4.5" fill="#21262d"/>
 <g clip-path="url(#barClip)">
-<rect x="25.00" y="72" width="168.48" height="9" fill="#f1e05a"/>
-<rect x="193.48" y="72" width="121.69" height="9" fill="#3178c6"/>
-<rect x="315.17" y="72" width="72.33" height="9" fill="#e34c26"/>
-<rect x="387.50" y="72" width="42.59" height="9" fill="#563d7c"/>
-<rect x="430.08" y="72" width="16.67" height="9" fill="#844FBA"/>
-<rect x="446.75" y="72" width="16.60" height="9" fill="#3572A5"/>
-<rect x="463.35" y="72" width="3.57" height="9" fill="#ff5a03"/>
-<rect x="466.92" y="72" width="3.08" height="9" fill="#b07219"/>
+<rect x="25.00" y="72" width="167.64" height="9" fill="#f1e05a"/>
+<rect x="192.64" y="72" width="122.09" height="9" fill="#3178c6"/>
+<rect x="314.73" y="72" width="71.31" height="9" fill="#e34c26"/>
+<rect x="386.04" y="72" width="42.59" height="9" fill="#563d7c"/>
+<rect x="428.63" y="72" width="17.19" height="9" fill="#3572A5"/>
+<rect x="445.82" y="72" width="16.80" height="9" fill="#844FBA"/>
+<rect x="462.62" y="72" width="4.35" height="9" fill="#ff5a03"/>
+<rect x="466.97" y="72" width="3.03" height="9" fill="#b07219"/>
 </g>
 <circle cx="30.0" cy="105.0" r="5" fill="#f1e05a"/>
 <text x="43.0" y="109.0" class="lang">JavaScript</text>
-<text x="233.5" y="109.0" class="pct" text-anchor="end">37.86%</text>
+<text x="233.5" y="109.0" class="pct" text-anchor="end">37.67%</text>
 <circle cx="252.5" cy="105.0" r="5" fill="#3178c6"/>
 <text x="265.5" y="109.0" class="lang">TypeScript</text>
-<text x="456.0" y="109.0" class="pct" text-anchor="end">27.35%</text>
+<text x="456.0" y="109.0" class="pct" text-anchor="end">27.43%</text>
 <circle cx="30.0" cy="131.0" r="5" fill="#e34c26"/>
 <text x="43.0" y="135.0" class="lang">HTML</text>
-<text x="233.5" y="135.0" class="pct" text-anchor="end">16.25%</text>
+<text x="233.5" y="135.0" class="pct" text-anchor="end">16.03%</text>
 <circle cx="252.5" cy="131.0" r="5" fill="#563d7c"/>
 <text x="265.5" y="135.0" class="lang">CSS</text>
 <text x="456.0" y="135.0" class="pct" text-anchor="end">9.57%</text>
-<circle cx="30.0" cy="157.0" r="5" fill="#844FBA"/>
-<text x="43.0" y="161.0" class="lang">HCL</text>
-<text x="233.5" y="161.0" class="pct" text-anchor="end">3.75%</text>
-<circle cx="252.5" cy="157.0" r="5" fill="#3572A5"/>
-<text x="265.5" y="161.0" class="lang">Python</text>
-<text x="456.0" y="161.0" class="pct" text-anchor="end">3.73%</text>
+<circle cx="30.0" cy="157.0" r="5" fill="#3572A5"/>
+<text x="43.0" y="161.0" class="lang">Python</text>
+<text x="233.5" y="161.0" class="pct" text-anchor="end">3.86%</text>
+<circle cx="252.5" cy="157.0" r="5" fill="#844FBA"/>
+<text x="265.5" y="161.0" class="lang">HCL</text>
+<text x="456.0" y="161.0" class="pct" text-anchor="end">3.78%</text>
 <circle cx="30.0" cy="183.0" r="5" fill="#ff5a03"/>
 <text x="43.0" y="187.0" class="lang">Astro</text>
-<text x="233.5" y="187.0" class="pct" text-anchor="end">0.80%</text>
+<text x="233.5" y="187.0" class="pct" text-anchor="end">0.98%</text>
 <circle cx="252.5" cy="183.0" r="5" fill="#b07219"/>
 <text x="265.5" y="187.0" class="lang">Java</text>
-<text x="456.0" y="187.0" class="pct" text-anchor="end">0.69%</text>
+<text x="456.0" y="187.0" class="pct" text-anchor="end">0.68%</text>
 <text x="25" y="223" class="note">Top 8 languages. Forks, archived repositories and Jupyter Notebook excluded.</text>
 </svg>
